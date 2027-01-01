@@ -1,28 +1,10 @@
-# Retrospektiivid
+# Kuidas ma õppisin?
 
-Kirjuta siia lühidalt, kuidas tööprotsess läks.
+Kasuta neid küsimusi iga [sprindi](ajakava-sprindid.md) lõpus. Kopeeri küsimused oma tööpäevikusse ning lisa sprindi number ja kuupäev.
 
-## Mis on retrospektiiv?
+1. Mis aitas mul eesti keeles kirjutada? Too üks lause.
+2. Kus jäin teksti või kujundusega hätta? Mida proovisin?
+3. Millist töövõtet jätkan ja mida muudan?
+4. Mille järgi saan järgmisel korral aru, et muudatus aitas?
 
-Retrospektiiv on lühike tagasivaade sellele, kuidas töö läks ja mida võiks järgmine kord paremini teha.
-
----
-
-## Retrospektiiv 1
-
-### Kuupäev
-
-### Mis läks hästi?
-- 
-- 
-- 
-
-### Mis oli keeruline?
-- 
-- 
-- 
-
-### Mida teeme järgmine kord teisiti?
-- 
-- 
-- 
+Järgmisel korral võrdle tulemust [vahekokkuvõttes](vahekokkuvõtted.md) seatud eesmärgiga.

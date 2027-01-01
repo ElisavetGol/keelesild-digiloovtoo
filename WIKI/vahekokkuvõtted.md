@@ -1,14 +1,12 @@
-# Vahekokkuvõtted
+# KeeleSilla vahekokkuvõtted
 
-Selles failis saate võtta kokku oma sprintide järgsed retrospektiivid ja toimunud tegevused. Vahekokkuvõtted aitavad teil kirja panna olulised tegevused ja märkamised, mis toetavad kaitsmiseks ettevalmistumist.
+Täida rida [sprindi](ajakava-sprindid.md) lõpus. Lisa viide oma failile ja üks eestikeelne näide. Kui töö jäi pooleli, kirjelda takistust.
 
-## Milleks see fail on?
+| Sprint | Kuupäev | Mis valmis ja kus see asub? | Millist sõna või väljendit kasutasin? | Mida teen järgmisena? |
+|---|---|---|---|---|
+| 1 · Teema | | | | |
+| 2 · Kavand | | | | |
+| 3 · Veebileht | | | | |
+| 4 · Viimistlus | | | | |
 
-
-## Vahekokkuvõte 1
-
-## Vahekokkuvõte 2
-
-## Vajadusel lisa uusi vahekokkuvõtteid
-
-Kopeeri üks plokk juurde ja täida see ära.
+Paaristöö korral kirjelda oma panust eraldi. [Vaata üle tööviis](retrospektiivid.md).

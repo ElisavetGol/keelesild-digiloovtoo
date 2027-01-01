@@ -1,110 +1,12 @@
-# Sprintide ajakava
+# KeeleSilla õppeteekonna sprindid
 
-Jaga projekt väiksemateks tööperioodideks ehk sprintideks. Iga sprint võiks keskenduda kindlale eesmärgile või tööetapile. Sprindid aitavad koondada tegevusi, mis tuleb teatud ajavahemikus ära teha. Nii saate tegeleda päriselt oluliste tegevustega ning jätta teised tegevused tahaplaanile. Näiteks võivad tööetapid olla: teema ja eesmärgi sõnastamine, digiloovtöö teema kinnitamine, testimine, kaitsmiseks ettevalmistumine jne.
+Näidisplaan hõlmab kaheksat 45-minutilist tundi. Õpetaja lepib klassiga kokku kuupäevad. Enne esimest tundi kontrollige, et [prototüüp](../index.html) avaneb ning töid saab salvestada.
 
-**Sprinte on digiloovtöö jooksul neli:**  
-1. Teooriaga tutvumine, läbitöötamine ning teoreetilise osa koostamine
-2. Persoonad, stsenaariumid ja nende kinnitamine, prototüübi loomine Lo-FI
-3. Hi-Fi prototüübi loomine, lahenduse katsetamine
-4. HI-FI valmis prototüüp, ettevalmistus kaitsmiseks, kokkuvõtete tegemine
+| Sprint ja tunnid | Eesmärk | Tegevused | Vahetulemus ja kontrollküsimus |
+|---|---|---|---|
+| 1 · 1–2 | Määratle sõnum | T1–T2. Vali teema, lugeja ja sõnad. | Tööplaan ja sõnaloend. Mida peab lugeja teada saama? |
+| 2 · 3–4 | Seo tekst ja pilt | T3–T4. Võrdle visandeid ning kirjuta mustand. | Kaks visandit ja tekst. Kas pealkiri annab edasi põhimõtte? |
+| 3 · 5–6 | Loo toimiv leht | T5–T6. Salvesta leht ja [kontrolli seda](testimine.md). | HTML-fail ja märkmed. Kas vastus on leitav ka kitsas aknas? |
+| 4 · 7–8 | Paranda ja esitle | T7–T8. Võrdle versioone ja põhjenda muudatusi. | Lõpptöö ja [kokkuvõte](lõppkokkuvõte.md). Kuidas muutus sõnum selgemaks? |
 
-Loe rohkem sprintide kohta [Digiloovtöö õpikust](https://web.htk.tlu.ee/informaatika/digiloovtoo/chapter/sprindi-moiste-ja-selle-koht-digiloovtoos/)  
-Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õpilasele.md)
-
-## Kuidas seda faili kasutada?
-
-- pane igale sprindile nimi või number;
-- kirjelda lühidalt, mis on selle sprindi eesmärk;
-- lisa peamised ülesanded;
-- sprindi lõpus kirjuta, mis sai tehtud ja mis jäi pooleli.
-
-## Sprint 1
-
-### Periood
-- Algus:
-- Lõpp:
-
-### Eesmärk
-Kirjuta siia, mida tahate selle sprindi lõpuks saavutada.
-
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
-
-### Vastutajad
-- 
-- 
-
-### Tulemus
-Mis sai selle sprindi jooksul valmis?
-
-### Märkused
-Mis läks hästi? Mis vajab muutmist?
-
-
-## Sprint 2
-
-### Periood
-- Algus:
-- Lõpp:
-
-### Eesmärk
-
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
-
-### Vastutajad
-- 
-- 
-
-### Tulemus
-
-### Märkused
-
-
-
-## Sprint 3
-
-### Periood
-- Algus:
-- Lõpp:
-
-### Eesmärk
-
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
-
-### Vastutajad
-- 
-- 
-
-### Tulemus
-
-### Märkused
-
-
-## Sprint 4
-
-### Periood
-- Algus:
-- Lõpp:
-
-### Eesmärk
-
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
-
-### Vastutajad
-- 
-- 
-
-### Tulemus
-
-### Märkused
+Iga sprindi alguses vali [ülesanded](planeeritavad-issued.md). Lõpus täida [vahekokkuvõte](vahekokkuvõtted.md) ja vali [retrospektiivi](retrospektiivid.md) põhjal üks järgmine samm. [Üldine arendusplaan](ajakava-üldine.md) käsitleb õpikeskkonna loomist.

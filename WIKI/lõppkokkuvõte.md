@@ -1,39 +1,12 @@
-# Lõppkokkuvõte
+# Minu veebilehe esitlus ja lõppkokkuvõte
 
-Kirjuta siia projekti lõpus kokkuvõte tehtud tööst.
+Täida pärast töö valmimist. Lisa töö pealkiri, kuupäev ja failide asukohad.
 
-## Mis projekt valmis?
+1. **Eesmärk.** Kellele kirjutasin ja millisele küsimusele leht vastab?
+2. **Informaatika.** Ava fail ja näita, kuidas kontrollisid lehte kahel aknalaiusel.
+3. **Eesti keel teise keelena.** Näita tekstis viit väljendit. Selgita üht sõnavormi ja võrdle üht lauset enne ja pärast parandamist.
+4. **Kunst.** Võrdle visandeid ja näita, kuidas muutsid teksti loetavamaks.
+5. **Tagasiside.** Mis selgus enesekontrollis? Kui keegi tööd luges, erista tema tähelepanek enda omast.
+6. **Minu areng.** Mida oskan nüüd paremini? Mida harjutan edasi? Ühistöö korral nimeta oma panus.
 
-Kirjelda lühidalt, mida te projekti käigus tegite ja mis lõpuks valmis sai.
-
-## Kas eesmärk sai täidetud?
-
-Selgita, kas saavutasite oma eesmärgi täielikult, osaliselt või on midagi veel pooleli.
-
-## Mis läks hästi?
-
-- 
-- 
-- 
-
-## Mis oli kõige keerulisem?
-
-- 
-- 
-- 
-
-## Mida te õppisite?
-
-- 
-- 
-- 
-
-## Mida teeksite järgmine kord teisiti?
-
-- 
-- 
-- 
-
-## Lõppmõte
-
-Kirjuta 1–3 lausega, milline oli teie projekti kõige olulisem tulemus või kogemus.
+Lisa kasutatud teksti- ja pildiallikad. Kontrolli [maatriksi](opitulemused.md) abil, et kõik tõendid oleksid kaasas.

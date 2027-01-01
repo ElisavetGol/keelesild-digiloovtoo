@@ -1,31 +1,15 @@
-# WIKI
+# KeeleSilla tööjuhised ja dokumentatsioon
 
-Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsiooni.
+[Projekti avaleht](../README.md) · [Õpilase tööleht](veebileht.md) · [Hindamisjuhend](../õpetaja%20materjalid/hindamisjuhend.md)
 
-## Kiirlingid
+| Küsimus | Dokumendid |
+|---|---|
+| Kellele ja milleks lehte luua? | [Projekti kirjeldus](projekti-kirjeldus.md), [persoonad](persoonad.md), [stsenaariumid](stsenaariumid.md) |
+| Kuidas õppimist toetada? | [Teooria](teooria.md), [õpitulemuste maatriks](opitulemused.md) |
+| Kuidas tööd jagada? | [Üldine ajakava](ajakava-üldine.md), [sprindid](ajakava-sprindid.md), [planeeritavad ülesanded](planeeritavad-issued.md) |
+| Kuidas edenemist kontrollida? | [Katsetamise plaan](testimine.md), [vahekokkuvõtted](vahekokkuvõtted.md), [retrospektiivid](retrospektiivid.md) |
+| Mida esitleda? | [Lõppkokkuvõte](lõppkokkuvõte.md) |
 
-- [Projekti kirjeldus](./projekti-kirjeldus.md)
-- [Persoonad](./persoonad.md)
-- [Stsenaariumid](./stsenaariumid.md)
-- [Teooria](./teooria.md)
-- [Ajakava (üldine)](./ajakava-uldine.md)
-- [Ajakava (sprindid)](./ajakava-sprindid.md)
-- [Planeeritavad issue'd](./planeeritavad-issued.md)
-- [Vahekokkuvõtted](./vahekokkuvotted.md)
-- [Retrospektiivid](./retrospektiivid.md)
-- [Lõppkokkuvõte](./loppkokkuvote.md)
+Õppeteekonna jaoks kasuta dokumentide alguses olevaid 8. klassi juhiseid. Pikemate dokumentide järgmised osad kirjeldavad ka varasema prototüübi võimalusi ja edasisi arendusideid. Projektifailid asuvad siin kaustas. GitHubi eraldi Wiki kasutamine on vabatahtlik.
 
-## Kuidas seda kausta kasutada?
-
-1. Alusta faili **projekti-kirjeldus.md** täitmisest.
-2. Seejärel tee läbi analüüsifailid: **persoonad** ja **stsenaariumid**.
-3. Pane paika üldine ajakava ja sprindid.
-4. Loo töö käigus issue’d vastavalt failile **planeeritavad-issue-d.md**.
-5. Projekti jooksul täida vahekokkuvõtteid ja retrospektiive.
-6. Projekti lõpus täida **lõppkokkuvote.md**.
-
-## Tähtis
-
-- See **WIKI** kaust on repositooriumi sees olev dokumentatsioonikaust.
-- See **ei ole sama asi** mis GitHubi eraldi Wiki funktsioon.
-- GitHub Wiki kasutamine võib olla lisavõimalus edasijõudnutele.
+[Õpilase GitHubi juhend](../juhendid/juhend-õpilasele.md) · [Juhend juhendajale](../juhendid/juhend-juhendajale.md) · [Digiloovtöö juhend](../õpetaja%20materjalid/digiloovtööjuhend.md)
