@@ -10,3 +10,24 @@ Need on KeeleSilla ülesande jaoks sõnastatud õpitulemused. Tähised seovad [t
 | E2 · Eesti keel teise keelena | Kirjutab sidusa teksti ning toimetab seda. | Tutvustab teemat ja põhjendab soovitust. | Mustand, lõpptekst ja paranduse selgitus | Pealkiri ja kaks seotud lõiku vastavad lugeja küsimusele. Soovitusel on põhjendus ning õpilane selgitab üht keeleparandust. |
 | K1 · Kunst | Valib sõnumile sobiva kompositsiooni. | Võrdleb kahte paigutust ja kavandab pildi rolli. | Kaks visandit ja valiku põhjendus | Visandid erinevad paigutuse poolest. Õpilane selgitab, mis köidab esmalt tähelepanu ja kuidas pilt toetab sisu. |
 | K2 · Kunst | Parandab kujunduse loetavust. | Võrdleb kirjasuurust, värve ja vahesid ning muudab kujundust. | Lehe või lõppkavandi kaks versiooni | Pealkiri eristub, tekst on taustal selge ja lõigud on eraldatud. Õpilane näitab ühe muudatuse mõju. |
+
+## Kuidas kolm ainet kokku saavad?
+
+Lugeja vajadus suunab nii sõnavalikut kui ka paigutust. Näiteks kui algaja peab kiiresti leidma osalemistingimuse, kirjutage see lühikese lausena, tõstke kujunduses esile ja kontrollige brauseris, kas see on ka kitsas aknas loetav.
+
+## Üldpädevus – digipädevus
+
+Otsige ja hinnake allikaid, kasutage pilte kokkulepitud tingimustel, hoidke alles tööversioonid ja jagage faile isikuandmeteta. Selgitage, kuidas ületasite ühe tehnilise raskuse. Need oskused ilmnevad töö käigus ega anna eraldi lisapunkte.
+
+## Minu tõendid
+
+Lisage iga rea juurde faili asukoht ja oma selgitus.
+
+| Tähis | Minu tõend | Mida see näitab? |
+|---|---|---|
+| I1 | | |
+| I2 | | |
+| E1 | | |
+| E2 | | |
+| K1 | | |
+| K2 | | |

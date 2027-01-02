@@ -1,43 +1,47 @@
-# Minu esimene eestikeelne veebileht
+# Tööleht „Minu eestikeelne veebileht“
 
-**Sinu ülesanne** on aidata uuel klassikaaslasel otsustada, kuhu pärast tunde minna. Võid tutvustada ka mõnda hobi või koolitegevust. Sõnasta küsimus, millele lugeja peab vastuse saama.
+## 1. Koguge viis sõna või väljendit
 
-## 1. Kogu sõnu
+**Näide.** Algaja on inimene, kes alles õpib. „See ring sobib algajale.“ Küsimus „kellele?“ aitab valida õige vormi.
 
-Vali viis sõna või väljendit. Kirjuta igaühe kõrvale tähendus või joonista väike pilt. Proovi sõna kohe lauses.
+| Sõna või väljend | Tähendus või pilt | Minu näitelause |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
-| Märksõna | Kuidas seda kasutada? |
+## 2. Kavandage kaks paigutust
+
+Lähtuge [stsenaariumist](stsenaariumid.md). Joonistage kaks visandit, millel on pealkiri, tekst ja pilt või sümbol eri kohtades.
+
+| Küsimus | Vastus |
 |---|---|
-| raamatukogu | Lähen raamatukokku. Loen raamatukogus. |
-| lähedal | Park on kooli lähedal. |
-| jalutama | Pärast tunde lähen jalutama. |
-| tasuta | Sissepääs on tasuta. |
-| soovitama | Soovitan seda kohta, sest … |
+| Esimese visandi fail |  |
+| Teise visandi fail |  |
+| Millise valisite ja miks? |  |
+| Mida lugeja esimesena märkab? |  |
+| Kuidas pilt sõnumit toetab? |  |
 
-## 2. Tee kaks visandit
+## 3. Kirjutage mustand
 
-Joonista paberile kaks võimalikku lehe paigutust. Märgi pealkirja, teksti ja enda loodud pildi või sümboli asukoht. Proovi, kas pealkiri paistab esimesena silma. Vali üks visand ja põhjenda valikut lugeja vajadusega.
+Kasutage kõiki viit väljendit. Vajaduse korral alustage sõnadega „Soovitan …, sest …“. Lugege tekst ette ja kontrollige sõnavorme.
 
-## 3. Kirjuta oma tekst
+**Pealkiri**
 
-Anna lehele sisukas pealkiri. Esimeses lõigus tutvusta kohta ja selle asukohta. Teises selgita, mida seal teha saab ja miks seda soovitad. Kasuta kõiki viit väljendit sobivas vormis.
+**Esimene lõik.** Mida lugejale tutvustate?
 
-**Kui vajad tuge**, alusta nii. „Minu lemmikkoht on … Seal saab … Soovitan seda kohta, sest …“
+**Teine lõik.** Mida soovitate ja miks?
 
-**Kui soovid lisaväljakutset**, võrdle kaht kohta ja selgita, kumba soovitad vihmase ilmaga.
+**Pildi autor, allikas ja kasutusluba või märge „enda loodud“**
 
-Loe tekst valjusti ette. Kontrolli näiteks, kas vastad küsimusele „kuhu?“ või „kus?“. Hoia esimene mustand alles.
+## 4. Looge veebileht
 
-## 4. Loo ja salvesta leht
+Avage arvutis brauseriga [index.html](../index.html). Valige õppija roll, teema ja vorm „Veebileht“. Sisestage loovstuudios pealkiri, sissejuhatus ja teine lõik. Valige „Loo eelvaade“ ja „Laadi HTML alla“. Hoidke mustand ja allalaaditud fail eraldi alles.
 
-Ava [prototüüp](../index.html) kohalikus brauseris. Vali näiteks „Minu kodulinn“ ja „Veebileht“. Sisesta loovstuudios pealkiri, sissejuhatus ja teine tekstilõik. Vajuta „Loo eelvaade“ ja seejärel „Laadi HTML alla“. Ava salvestatud fail uuesti ning kontrolli täpitähti ja teksti loetavust kitsas aknas.
+Kui redaktor ei võimalda paigutust või pilti muuta, lisage eraldi värviline lõppkavand. Võite kasutada ka õpetajaga kokku lepitud veebiredaktorit. Ärge sisestage isikuandmeid.
 
-Kui redaktor ei lase paigutust või pilti muuta, lisa tööle eraldi värviline lõppkavand. Näita sellel teksti ja tausta kontrasti ning seda, kuidas pilt aitab sõnumit mõista. Võid kasutada ka õpetajaga kokku lepitud veebiredaktorit.
+## 5. Kontrollige ja parandage
 
-## 5. Kontrolli ja paranda
-
-Küsi lugejalt „Kuhu sa läheksid ja miks? Milline sõna jäi segaseks?“. Kui töötad üksi, vasta ise ja märgi see enesekontrolliks. Tee vähemalt üks keeleline ja üks visuaalne parandus. Säilita mõlemad versioonid.
-
-**Esita** sõnaloend, visandid, mustand, avatav veebileht, vajaduse korral lõppkavand ning [lühike kokkuvõte](lõppkokkuvõte.md). Kasuta enda pilti või märgi võõra pildi autor, allikas ja kasutusluba. Ära lisa isikuandmeid.
-
-[Hindamise alused](opitulemused.md) · [Tööplaan](ajakava-sprindid.md)
+Täitke [kontrollileht](testimine.md). Säilitage veebilehe või kavandi mõlemad versioonid. Esitage tööleht, failid ja [lõppkokkuvõte](lõppkokkuvõte.md).

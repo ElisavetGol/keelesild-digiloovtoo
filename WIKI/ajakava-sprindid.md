@@ -1,12 +1,41 @@
-# KeeleSilla õppeteekonna sprindid
+# Töö sprintide kaupa
 
-Näidisplaan hõlmab kaheksat 45-minutilist tundi. Õpetaja lepib klassiga kokku kuupäevad. Enne esimest tundi kontrollige, et [prototüüp](../index.html) avaneb ning töid saab salvestada.
+Sprint on lühike tööetapp, mille lõpus näitate vahetulemust. Valige [stardipaketist](planeeritavad-issued.md) ülesanded ja lisage enda omad. Pange tähtajad [ajakavasse](ajakava-üldine.md).
 
-| Sprint ja tunnid | Eesmärk | Tegevused | Vahetulemus ja kontrollküsimus |
-|---|---|---|---|
-| 1 · 1–2 | Määratle sõnum | T1–T2. Vali teema, lugeja ja sõnad. | Tööplaan ja sõnaloend. Mida peab lugeja teada saama? |
-| 2 · 3–4 | Seo tekst ja pilt | T3–T4. Võrdle visandeid ning kirjuta mustand. | Kaks visandit ja tekst. Kas pealkiri annab edasi põhimõtte? |
-| 3 · 5–6 | Loo toimiv leht | T5–T6. Salvesta leht ja [kontrolli seda](testimine.md). | HTML-fail ja märkmed. Kas vastus on leitav ka kitsas aknas? |
-| 4 · 7–8 | Paranda ja esitle | T7–T8. Võrdle versioone ja põhjenda muudatusi. | Lõpptöö ja [kokkuvõte](lõppkokkuvõte.md). Kuidas muutus sõnum selgemaks? |
+## Sprint 0. Harjutamine · T1–T2
 
-Iga sprindi alguses vali [ülesanded](planeeritavad-issued.md). Lõpus täida [vahekokkuvõte](vahekokkuvõtted.md) ja vali [retrospektiivi](retrospektiivid.md) põhjal üks järgmine samm. [Üldine arendusplaan](ajakava-üldine.md) käsitleb õpikeskkonna loomist.
+Leppige kokku tööviis. Täitke [projekti kirjelduse](projekti-kirjeldus.md) tööjaotus. Harjutage [Markdowni](../juhendid/Markdown-juhend.md) abil pealkirja ja lingi lisamist. Tutvuge [GitHubi ülesannetega](../juhendid/juhend-issuede-kohta.md) ja [Kanbani tahvliga](../juhendid/kanban.md). Harjutada saab ka kohalikus failis.
+
+**Kontroll.** Kas igaüks oskab leida oma ülesande, lisada tõendi ja muuta ülesande olekut?
+
+## Sprint 1. Idee ja taust · T3–T4
+
+Valige teema, lugeja ja eesmärk. Täitke [taustauuring](teooria.md) ning [töölehe](veebileht.md) sõnapank. Põhjendage ühe allika valikut.
+
+**Kontroll.** Kas oskate öelda, millise otsuse lugeja teie lehe abil teeb?
+
+## Sprint 2. Lugeja ja kavand · T5–T7
+
+Koostage oma [persoona](persoonad.md) ja [stsenaarium](stsenaariumid.md). Visandage kaks paigutust ning kirjutage mustand. Proovige stsenaariumi sammud valitud visandil läbi.
+
+**Kontroll.** Milline lause või pilt aitab lugejal küsimusele vastata?
+
+## Sprint 3. Veebileht ja katsetamine · T8–T9
+
+Looge [töölehe](veebileht.md) järgi esimene veebileht. Avage salvestatud fail ja täitke [kontrollileht](testimine.md). Eristage enda tähelepanekuid lugeja öeldust.
+
+**Kontroll.** Milline koht vajab parandamist ja mille põhjal seda teate?
+
+## Sprint 4. Viimistlus · T10–T11
+
+Parandage teksti ja kujundust. Korrake kontrolli. Koostage [lõppkokkuvõte](lõppkokkuvõte.md) ja leidke iga [õpitulemuse](opitulemused.md) kohta tõend.
+
+**Kontroll.** Kas mõlemast muudatusest on alles varasem ja uus versioon?
+
+## Iga sprindi lõpus
+
+Täitke [vahekokkuvõte](vahekokkuvõtted.md) ja [retrospektiiv](retrospektiivid.md). Näiteks võib järgmine samm olla „Proovin, kas lühem pealkiri mahub kitsasse aknasse“.
+
+## Kaitsmine
+
+Avage leht ja näidake lugeja teekonda. Iga autor selgitab oma panust ning üht keelelist ja üht kujunduslikku valikut. Vaadake [hindamisjuhendit](../õpetaja%20materjalid/hindamisjuhend.md).

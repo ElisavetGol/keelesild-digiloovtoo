@@ -1,15 +1,15 @@
-# KeeleSilla tööjuhised ja dokumentatsioon
+# KeeleSilla töökaust
 
-[Projekti avaleht](../README.md) · [Õpilase tööleht](veebileht.md) · [Hindamisjuhend](../õpetaja%20materjalid/hindamisjuhend.md)
+[Avaleht](../README.md) · [Õpitulemused](opitulemused.md) · [Hindamisjuhend](../õpetaja%20materjalid/hindamisjuhend.md)
 
-| Küsimus | Dokumendid |
+Näited on väljamõeldud. Jätke need juhiseks ja täitke tühjad väljad oma projekti kohta. Pikema vastuse jaoks võite tabeli alla lisada teksti või viite failile.
+
+| Millal? | Milliseid dokumente täita? |
 |---|---|
-| Kellele ja milleks lehte luua? | [Projekti kirjeldus](projekti-kirjeldus.md), [persoonad](persoonad.md), [stsenaariumid](stsenaariumid.md) |
-| Kuidas õppimist toetada? | [Teooria](teooria.md), [õpitulemuste maatriks](opitulemused.md) |
-| Kuidas tööd jagada? | [Üldine ajakava](ajakava-üldine.md), [sprindid](ajakava-sprindid.md), [planeeritavad ülesanded](planeeritavad-issued.md) |
-| Kuidas edenemist kontrollida? | [Katsetamise plaan](testimine.md), [vahekokkuvõtted](vahekokkuvõtted.md), [retrospektiivid](retrospektiivid.md) |
-| Mida esitleda? | [Lõppkokkuvõte](lõppkokkuvõte.md) |
+| Alustades | [Üldine ajakava](ajakava-üldine.md), [sprindid](ajakava-sprindid.md), [ülesanded](planeeritavad-issued.md) |
+| Idee valimisel | [Projekti kirjeldus](projekti-kirjeldus.md), [teooria](teooria.md), [veebilehe tööleht](veebileht.md) |
+| Kavandamisel | [Persoonad](persoonad.md), [stsenaariumid](stsenaariumid.md) |
+| Veebilehe valmimisel | [Kontrollileht](testimine.md), [lõppkokkuvõte](lõppkokkuvõte.md) |
+| Iga sprindi lõpus | [Vahekokkuvõtted](vahekokkuvõtted.md), [retrospektiivid](retrospektiivid.md) |
 
-Õppeteekonna jaoks kasuta dokumentide alguses olevaid 8. klassi juhiseid. Pikemate dokumentide järgmised osad kirjeldavad ka varasema prototüübi võimalusi ja edasisi arendusideid. Projektifailid asuvad siin kaustas. GitHubi eraldi Wiki kasutamine on vabatahtlik.
-
-[Õpilase GitHubi juhend](../juhendid/juhend-õpilasele.md) · [Juhend juhendajale](../juhendid/juhend-juhendajale.md) · [Digiloovtöö juhend](../õpetaja%20materjalid/digiloovtööjuhend.md)
+Kasutage selle kausta faile. GitHubi eraldi Wiki pole vajalik. [GitHubi juhendid](../juhendid/README.md)

@@ -1,10 +1,13 @@
-# Kuidas ma õppisin?
+# Retrospektiiv ehk kuidas ma õppisin
 
-Kasuta neid küsimusi iga [sprindi](ajakava-sprindid.md) lõpus. Kopeeri küsimused oma tööpäevikusse ning lisa sprindi number ja kuupäev.
+Täitke individuaalselt iga sprindi lõpus. Kirjeldage konkreetset töövõtet. Järgmise sprindi alguses vaadake oma plaan uuesti üle.
 
-1. Mis aitas mul eesti keeles kirjutada? Too üks lause.
-2. Kus jäin teksti või kujundusega hätta? Mida proovisin?
-3. Millist töövõtet jätkan ja mida muudan?
-4. Mille järgi saan järgmisel korral aru, et muudatus aitas?
+**Näide.** „Lugesin lõigu ette ja märkasin, et kordasin sama sõna. Järgmine kord loen teksti ette juba enne küljendamist.“
 
-Järgmisel korral võrdle tulemust [vahekokkuvõttes](vahekokkuvõtted.md) seatud eesmärgiga.
+| Sprint | Mis aitas? | Kus jäin hätta? | Mida proovin teisiti? | Kuidas kontrollin mõju? |
+|---|---|---|---|---|
+| 0 | | | | |
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |

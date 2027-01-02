@@ -1,12 +1,39 @@
-# Minu veebilehe esitlus ja lõppkokkuvõte
+# Lõppkokkuvõte ja kaitsmine
 
-Täida pärast töö valmimist. Lisa töö pealkiri, kuupäev ja failide asukohad.
+Koostage kokkuvõte [vahekokkuvõtete](vahekokkuvõtted.md) ja säilinud tööversioonide põhjal. Tooge üldise hinnangu asemel konkreetne näide.
 
-1. **Eesmärk.** Kellele kirjutasin ja millisele küsimusele leht vastab?
-2. **Informaatika.** Ava fail ja näita, kuidas kontrollisid lehte kahel aknalaiusel.
-3. **Eesti keel teise keelena.** Näita tekstis viit väljendit. Selgita üht sõnavormi ja võrdle üht lauset enne ja pärast parandamist.
-4. **Kunst.** Võrdle visandeid ja näita, kuidas muutsid teksti loetavamaks.
-5. **Tagasiside.** Mis selgus enesekontrollis? Kui keegi tööd luges, erista tema tähelepanek enda omast.
-6. **Minu areng.** Mida oskan nüüd paremini? Mida harjutan edasi? Ühistöö korral nimeta oma panus.
+**Näide keeleparandusest.** „Lähen kunstiringis“ → „Lähen kunstiringi“. Tegusõna „lähen“ juurde sobib küsimus „kuhu?“.
 
-Lisa kasutatud teksti- ja pildiallikad. Kontrolli [maatriksi](opitulemused.md) abil, et kõik tõendid oleksid kaasas.
+## Meie tulemus
+
+| Küsimus | Vastus |
+|---|---|
+| Pealkiri ja tööfaili asukoht |  |
+| Kellele lehe lõime ja miks? |  |
+| Kuidas jõuab lugeja vastuseni? |  |
+| Mis selgus kontrollis ja mis jäi kontrollimata? |  |
+| Keeleparandus enne ja pärast koos põhjendusega |  |
+| Kujundusparandus enne ja pärast koos põhjendusega |  |
+| Mida teeksime edasi? |  |
+| Teksti- ja pildiallikad ning kasutusload |  |
+
+## Minu panus
+
+Täitke iga autori kohta eraldi.
+
+| Küsimus | Vastus |
+|---|---|
+| Autori tähis |  |
+| Minu tehtud töö ja tõend |  |
+| Viis väljendit ja ühe vormi selgitus |  |
+| Mida õppisin? |  |
+| Mida harjutan edasi? |  |
+| Kas kasutasin tehisaru? Kui jah, siis millist vahendit, milleks ning mida kontrollisin ja muutsin? |  |
+
+## Kaitsmise kava
+
+- [ ] Näitame salvestatud lehte ja lugeja teekonda.
+- [ ] Võrdleme mustandit ja lõpptulemust.
+- [ ] Iga autor selgitab oma valikuid ja vastab küsimustele.
+
+Kontrollige [õpitulemusi](opitulemused.md) ja [hindamisjuhendit](../õpetaja%20materjalid/hindamisjuhend.md).

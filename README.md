@@ -1,36 +1,32 @@
 # KeeleSild
 
-**Digiloovtöö 8. klassile** ühendab eesti keele õppimise, informaatika ja kunsti. Loote eestikeelse veebilehe, mis aitab uuel klassikaaslasel otsustada, kuhu pärast tunde minna.
+**Digiloovtöö 8. klassile** ühendab eesti keele õppimise, informaatika ja kunsti. Loote eestikeelse veebilehe, mis aitab eakaaslasel teha ühe valiku.
 
 ## Mis on selle projekti mõte?
 
-Teie olete **veebilehe autorid**. Kujutage ette, et uus klassikaaslane ei tunne veel teie kodukohta. Ta tahab teada, mida siin pärast kooli teha saab. Kas soovitaksite talle raamatukogu, rulaparki või mõnda huviringi?
+Teie olete veebilehe autorid. Valige ise teema ja lugeja. Näiteks võib uus klassikaaslane tahta teada, kas kunstiringi saab tulla ka algaja. Kuidas aitavad teda teie sõnad, pilt ja lehe paigutus?
 
-Kirjutage nii, et **lugeja** saaks aru, kus soovitatud koht asub, mida seal teha saab ja miks tasub sinna minna. Otsustage ise,
-
-- millist kohta või tegevust tutvustate,
-- milliseid eestikeelseid sõnu ja väljendeid selleks vajate,
-- kuidas paigutate pealkirja, teksti ja pildi, et lugeja leiaks olulise kiiresti üles.
+Iga näide on mõeldud abiks. Täitke tühjad mallid oma idee põhjal. Valmis töö on eestikeelne veebileht, mille kujundust ja teksti oskate põhjendada.
 
 ## Kust alustada?
 
-1. Lugege [projekti kirjeldust](WIKI/projekti-kirjeldus.md) ja avage [õpilase tööleht](WIKI/veebileht.md).
-2. Sõnastage lugeja küsimus ning valige viis sõna või väljendit, mida tahate oma tekstis kasutada.
-3. Vaadake [sprintide ajakava](WIKI/ajakava-sprindid.md) ja leidke [ülesannete tabelist](WIKI/planeeritavad-issued.md) esimese sprindi ülesanded T1 ja T2.
-4. Avage oma arvutis brauseriga [KeeleSilla fail index.html](index.html). Valige õppija roll, sobiv teema ja vorm „Veebileht“.
-
-Kui kasutate GitHubi, tutvuge [õpilase juhendiga](juhendid/juhend-õpilasele.md) ja lisage ülesanded [Kanbani tahvlile](juhendid/kanban.md).
+1. Avage [projekti kirjeldus](WIKI/projekti-kirjeldus.md) ja leppige kokku tööjaotus.
+2. Vaadake [sprintide juhendit](WIKI/ajakava-sprindid.md) ja märkige tähtajad [ajakavasse](WIKI/ajakava-üldine.md).
+3. Valige [stardiülesanded](WIKI/planeeritavad-issued.md) ja lisage oma ülesanded. Abiks on [õpilase juhend](juhendid/juhend-õpilasele.md).
+4. Tutvuge [veebilehe töölehega](WIKI/veebileht.md). KeeleSilla kasutamiseks avage kohalik [index.html](index.html) brauseris.
 
 ## Töö käik
 
-Näidisplaanis on neli sprinti ehk lühikest tööetappi. Iga sprint kestab kaks 45-minutilist tundi. Täpsed kuupäevad lepite kokku õpetajaga.
+Näidisplaan kestab kümme õppenädalat. Kuupäevad lepite kokku õpetajaga.
 
-| Sprint | Tunnid | Eesmärk | Vahetulemus |
+| Sprint | Nädal | Eesmärk | Vahetulemus |
 |---|---|---|---|
-| 1 | 1–2 | Valige teema ja koguge sõnavara. | Lugeja küsimus, tööplaan ja viis väljendit |
-| 2 | 3–4 | Võrrelge kahte kujundust ja kirjutage tekst. | Kaks visandit, pealkiri ja kaks seotud lõiku |
-| 3 | 5–6 | Looge veebileht ja kontrollige seda kahes aknalaiuses. | Salvestatud HTML-fail ja kontrollimärkmed |
-| 4 | 7–8 | Parandage sõnastust ja kujundust ning esitlege tööd. | Valmis veebileht, paranduste näited ja lõppkokkuvõte |
+| 0 | 1 | Harjutage Markdowni, GitHubi ja Kanbani kasutamist. | Tööjaotus ja harjutusülesanne |
+| 1 | 2–3 | Valige teema, uurige tausta ja koguge sõnu. | Eesmärk, allikad ja viis väljendit |
+| 2 | 4–5 | Kavandage leht oma lugejale. | Persoona, stsenaarium, kaks visandit ja mustand |
+| 3 | 6–8 | Looge veebileht ja kontrollige seda. | HTML-fail ja tähelepanekud |
+| 4 | 9 | Parandage keelt ja kujundust. | Valmis leht ja kokkuvõte |
+| Kaitsmine | 10 | Selgitage oma valikuid. | Esitlus |
 
 ## Dokumendid
 
@@ -38,8 +34,8 @@ Näidisplaanis on neli sprinti ehk lühikest tööetappi. Iga sprint kestab kaks
 |---|---|
 | [Projekti kirjeldus](WIKI/projekti-kirjeldus.md) | Tutvuge KeeleSilla eesmärgi ja sihtrühmaga. |
 | [Teooria](WIKI/teooria.md) | Uurige, kuidas veebilehe loomine toetab keeleõpet. |
-| [Persoonad](WIKI/persoonad.md) | Mõelge näidete abil, millist tuge õppija vajab. |
-| [Stsenaariumid](WIKI/stsenaariumid.md) | Vaadake, kuidas Maria jõuab ideest valmis veebileheni. |
+| [Persoonad](WIKI/persoonad.md) | Mõelge näite abil, millist teavet lugeja vajab. |
+| [Stsenaariumid](WIKI/stsenaariumid.md) | Vaadake, kuidas Maria leiab kunstiringi kohta vastuse. |
 | [Õpitulemused](WIKI/opitulemused.md) | Kontrollige, kuidas näidata oma oskusi kõigis kolmes aines. |
 | [Õpilase tööleht](WIKI/veebileht.md) | Kasutage sõnavaranäiteid ja lausealgusi ning järgige tööjuhiseid. |
 | [Katsetamise plaan](WIKI/testimine.md) | Kontrollige, kas leht avaneb ja lugeja mõistab soovitust. |
